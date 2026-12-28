@@ -1,0 +1,5 @@
+{"fase": "1-1", "trechos": [
+  {"nome": "entrada", "dificuldade": 1, "inimigos": 0, "recompensa": "", "checkpoint": true},
+  {"nome": "primeiro inimigo", "dificuldade": 2, "inimigos": 1, "recompensa": "moedas", "checkpoint": false},
+  {"nome": "arena", "dificuldade": 6, "inimigos": 4, "recompensa": "chave", "checkpoint": false}
+]}

@@ -1,0 +1,8 @@
+{
+  "perfis": [
+    {"pasta": "sprites/*", "formatos": ["png"], "nome": "^[a-z0-9]+(_[a-z0-9]+)*$", "max": 2048, "alfa": true, "margem": 1, "sequencia": true},
+    {"pasta": "ui/*", "formatos": ["png"], "nome": "^[a-z0-9]+(_[a-z0-9]+)*$", "max": 1024, "multiplo": 4},
+    {"pasta": "backgrounds/*", "formatos": ["png", "jpg", "webp"], "max": 4096, "max_kb": 4096},
+    {"pasta": "*", "formatos": ["png", "jpg", "webp"], "nome": "^[a-z0-9]+(_[a-z0-9]+)*$", "max": 4096}
+  ]
+}

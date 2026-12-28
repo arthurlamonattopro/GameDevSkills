@@ -1,0 +1,7 @@
+{
+  "marco": "Protótipo",
+  "tarefas": [
+    {"id": "T1", "titulo": "Definir core loop", "skill": "game-designer", "prioridade": "P0", "status": "afazer", "depende": [], "pronto_quando": "gdd.md descreve o loop com entradas e saídas"},
+    {"id": "T2", "titulo": "Movimento do jogador", "skill": "game-programmer", "prioridade": "P0", "status": "afazer", "depende": ["T1"], "pronto_quando": "andar e pular funcionam numa sala de teste"}
+  ]
+}

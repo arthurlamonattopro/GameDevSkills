@@ -1,0 +1,16 @@
+/* Modelo: troque os valores conforme o projeto e confira o contraste. */
+:root {
+  --fundo: #ffffff; --superficie: #f3f4f6; --texto: #111827; --texto-suave: #4b5563;
+  --acao: #1d4ed8; --acao-texto: #ffffff; --erro: #b91c1c; --sucesso: #166534;
+  --fonte: system-ui, sans-serif;
+  --t-sm: .875rem; --t-base: 1rem; --t-lg: 1.25rem; --t-xl: 1.563rem; --t-2xl: 1.953rem;
+  --e-1: .25rem; --e-2: .5rem; --e-3: .75rem; --e-4: 1rem; --e-6: 1.5rem; --e-8: 2rem; --e-12: 3rem;
+  --raio-controle: .375rem; --raio-painel: .75rem;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --fundo: #111827; --superficie: #1f2937; --texto: #f9fafb; --texto-suave: #d1d5db;
+    --acao: #93c5fd; --acao-texto: #111827; --erro: #fca5a5; --sucesso: #86efac;
+  }
+}

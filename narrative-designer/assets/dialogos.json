@@ -1,0 +1,7 @@
+{"inicio": "guarda_01", "nos": {
+  "guarda_01": {"quem": "Guarda", "texto": "O portão fecha ao anoitecer.", "escolhas": [
+    {"texto": "Preciso entrar.", "vai": "guarda_02"},
+    {"texto": "Volto depois.", "vai": null}
+  ]},
+  "guarda_02": {"quem": "Guarda", "texto": "Então seja rápido.", "escolhas": []}
+}}
